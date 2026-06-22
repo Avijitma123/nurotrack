@@ -1,0 +1,9 @@
+monai
+torch
+numpy
+pandas
+scipy
+scikit-learn
+nibabel
+matplotlib
+tqdm

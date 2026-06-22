@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS metadata
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# Local datasets and medical imaging volumes
+data/raw/*
+*.nii
+*.nii.gz
+
+# Model checkpoints and training runs
+models/*.pth
+models/*.pt
+runs/
+outputs/
+outputs_*/
+
+# Generated artifacts
+reports/figures/*.png
+reports/tables/*.csv
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
+!reports/tables/.gitkeep

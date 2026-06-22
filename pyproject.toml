@@ -1,0 +1,24 @@
+[project]
+name = "nurotrack"
+version = "0.1.0"
+description = "Brain tumor segmentation experiments on the MSD BraTS dataset."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "monai",
+    "torch",
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "nibabel",
+    "matplotlib",
+    "tqdm",
+]
+
+[tool.setuptools]
+packages = ["nurotrack"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
