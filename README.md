@@ -75,6 +75,21 @@ python scripts/visualization/visualize_sample.py
 python scripts/visualization/visualize_each_class.py
 ```
 
+## Analysis Figures
+
+`scripts/analysis/volume_analysis_all.py` computes tumor volumes from every training label mask and writes the numeric report to `reports/tables/tumor_volume_report.csv`.
+
+It also creates two dataset-level figures:
+
+- `whole_tumor_volume_distribution.png`: histogram of whole-tumor volume across all cases. This helps show whether the dataset is dominated by small, medium, or very large tumors.
+- `tumor_subregion_volume_boxplot.png`: boxplot comparing edema, non-enhancing/core, enhancing tumor, and whole-tumor volumes. This helps compare class imbalance across tumor sub-regions.
+
+Preview of the whole-tumor volume distribution:
+
+![Whole tumor volume distribution](docs/figures/whole_tumor_volume_distribution.png)
+
+Generated analysis outputs under `reports/` are ignored by git. The image above is a lightweight README preview copied into `docs/figures/`.
+
 ## GitHub Notes
 
 - `data/raw/`, `models/*.pth`, training runs, generated tables, and generated figures are ignored.
